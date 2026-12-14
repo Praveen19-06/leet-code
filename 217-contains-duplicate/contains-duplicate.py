@@ -1,8 +1,17 @@
 class Solution(object):
-    def containsDuplicate(self, nums):
-        nums.sort()
-        for i in range(len(nums)-1):
-            if nums[i]==nums[i+1]:
+    def containsDuplicate(self, num):
+        num.sort()
+   
+        left=0
+        right=left+1
+        while left<right and right<len(num):
+            
+            if num[left]==num[right]:
                 return True
-        return False    
+                left+=1
+                right=left+1
+            else:
+                left+=1
+                right=left+1
+        return False  
         
