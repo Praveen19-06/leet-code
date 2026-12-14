@@ -8,8 +8,7 @@ class Solution(object):
             
             if num[left]==num[right]:
                 return True
-                left+=1
-                right=left+1
+               
             else:
                 left+=1
                 right=left+1
