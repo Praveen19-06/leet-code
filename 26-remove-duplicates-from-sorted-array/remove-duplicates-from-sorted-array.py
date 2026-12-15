@@ -3,8 +3,7 @@ class Solution(object):
 
         new_arr = []
 
-        if not nums:
-            return 0
+        
 
         left = 0
         right = left + 1
