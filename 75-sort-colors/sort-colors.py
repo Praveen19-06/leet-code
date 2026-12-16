@@ -1,11 +1,16 @@
 
 class Solution:
     def sortColors(self, nums):
-        n = len(nums)
+        left = 0
+        right = 1
 
-        for i in range(n):
-            for j in range(n-i-1):
-                if nums[j] > nums[j+1]:
-                    nums[j], nums[j+1] = nums[j+1], nums[j]
+        while right < len(nums):
+            if nums[left] > nums[right]:
+                nums[left], nums[right] = nums[right], nums[left]
+                left = 0
+                right = 1
+            else:
+                left += 1
+                right += 1
 
         return nums
