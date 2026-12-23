@@ -1,11 +1,7 @@
 class Solution(object):
     def intersection(self, nums1, nums2):
       
-        ans=[]
+        ans = set(nums1).intersection(set(nums2))
 
-        for i in range(len(nums1)):
-            for j in range(len(nums2)):
-                if nums1[i]==nums2[j]:
-                    ans.append(nums1[i])
-        return list(set(ans))
+        return(list(ans))
         
